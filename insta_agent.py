@@ -15,10 +15,10 @@ if sys.platform == 'win32':
 
 load_dotenv()
 
-# Instagram Graph API credentials
-PAGE_ACCESS_TOKEN = "EAALFJWccgHYBPasiq58SYSBfZAO2YQrz2yxOVuXCeS19KU4ZBSdEZC0O8XSw2OZCRukTv4XzIwOVaqOSMdctOrwbnZBKd1NOK4pXMwr7CrWBZCfLnIT2ZCx1okJpedAFOMcx1MlZAlMiY23bil7iYQs7MtPAkGA3MYLz72aYDfMUsvgyZAgpdk4RH6VikzqT9HeHSNgMDRdb5"
-IG_USER_ID = "17841472634175163"
-GEMINI_API_KEY = "AIzaSyD9f8y0U7XTrfNKy6ql64jDOR7AsXWysgo"
+# Instagram Graph API credentials from environment variables
+PAGE_ACCESS_TOKEN = os.getenv("PAGE_ACCESS_TOKEN")
+IG_USER_ID = os.getenv("IG_USER_ID")
+GEMINI_API_KEY = os.getenv("GEMINI_API_KEY")
 
 from typing import TypedDict
 
